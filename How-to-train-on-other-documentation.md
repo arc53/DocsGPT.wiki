@@ -12,7 +12,7 @@ It currently uses OPEN_AI to create vector store, so make sure your documentatio
 You can usually find it on github in docs/ folder for most open-source projects.
 If anyting just conver whatever you find to txt and feed it.
 
-### 2. Run ingest.py
+### 2. Run scripts/ingest.py
 
 `python ingest.py`
 
