@@ -24,3 +24,16 @@ To install the Chrome extension:
 7. Select the "Chrome" folder where the DocsGPT files have been unzipped (docsgpt-main > extensions > chrome)
 8. The extension should now be added to Google Chrome and can be managed on the Extensions page
 9. To disable or remove the extension, simply turn off the toggle switch on the extension card or click on the "Remove" button
+
+
+### Switching between sample documentation
+
+Navigate to `/application/vectorstores`
+
+Choose project and name.
+
+Copy `docs.index` and `faiss_store.pkl` files 
+
+Paste and replace in `/application` folder
+
+Launch your web app
