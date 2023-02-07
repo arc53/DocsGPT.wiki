@@ -2,19 +2,25 @@
 This AI can use any documentation, but first it needs to be prepared for similarity search. 
 
 Start by going to 
-`/scripts/ingest_rst.py`
+`/scripts/` folder
 
 If you open this file you will see that it uses rst files from the folder to create a `docs.index` and `faiss_store.pkl`. 
 
 It currently uses OPEN_AI to create vector store, so make sure your documentation is not too big. Pandas cost me around 3-4$
 
+You can usually find documentation on github in docs/ folder for most open-source projects.
+
 ### 1. Find documentation in .rst and create a folder with it in your scripts directory
-You can usually find it on github in docs/ folder for most open-source projects.
-If anyting just conver whatever you find to txt and feed it.
+Name it `inputs/`
+Put all your .rst files in there
+
+If there are no .rst files just convert whatever you find to txt and feed it. (dont forget to change the extension in script)
 
 ### 2. Run scripts/ingest.py
 
 `python ingest.py`
+
+It will tell you how much it will cost
 
 ### 3. Move `docs.index` and `faiss_store.pkl` files to application folder. 
 
