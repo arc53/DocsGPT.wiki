@@ -11,7 +11,7 @@ Copy .env_sample and create .env with your openai API token
 4. Run the app
 `python app.py`
 
-### Launching Chrome Extension
+### Chrome Extension
 
 To install the Chrome extension:
 
