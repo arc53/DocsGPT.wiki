@@ -1,4 +1,4 @@
-Welcome to the docsgpt wiki!
+Welcome to the DocsGPT wiki!
 
 ## Guides:
 
