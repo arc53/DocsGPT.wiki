@@ -2,7 +2,7 @@ Welcome to the DocsGPT wiki!
 
 ## Guides:
 
-### Launch web app
+### Launching web app
 1. Navigate to `/application` folder
 2. Install dependencies
 `pip install -r requirements.txt`
