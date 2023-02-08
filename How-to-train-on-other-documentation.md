@@ -4,7 +4,7 @@ This AI can use any documentation, but first it needs to be prepared for similar
 Start by going to 
 `/scripts/` folder
 
-If you open this file you will see that it uses rst files from the folder to create a `docs.index` and `faiss_store.pkl`. 
+If you open this file you will see that it uses RST files from the folder to create a `docs.index` and `faiss_store.pkl`. 
 
 It currently uses OPEN_AI to create vector store, so make sure your documentation is not too big. Pandas cost me around 3-4$
 
