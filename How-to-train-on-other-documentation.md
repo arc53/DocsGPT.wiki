@@ -26,7 +26,9 @@ And write your OpenAI api key inside
 
 It will tell you how much it will cost
 
-### 4. Move `docs.index` and `faiss_store.pkl` files to application folder. 
+### 4. Move `docs.index` and `faiss_store.pkl` generated in `scripts/` to `application/` folder. 
+
 
 ### 5. Run web app
 Once you run it will use new context that is relevant to your documentation
+Make sure you select default in the dropdown in the UI
