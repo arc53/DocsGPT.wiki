@@ -16,13 +16,17 @@ Put all your .rst files in there
 
 If there are no .rst files just convert whatever you find to txt and feed it. (dont forget to change the extension in script)
 
-### 2. Run scripts/ingest.py
+### 2. Create .env file in `scripts/` folder
+And write your OpenAI api key inside
+`OPENAI_API_KEY=<your-api-key>`
+
+### 3. Run scripts/ingest.py
 
 `python ingest.py`
 
 It will tell you how much it will cost
 
-### 3. Move `docs.index` and `faiss_store.pkl` files to application folder. 
+### 4. Move `docs.index` and `faiss_store.pkl` files to application folder. 
 
-### 4. Run web app
+### 5. Run web app
 Once you run it will use new context that is relevant to your documentation
