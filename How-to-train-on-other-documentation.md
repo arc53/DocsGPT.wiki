@@ -17,7 +17,7 @@ Put all your .rst files in there
 If there are no .rst files just convert whatever you find to txt and feed it. (dont forget to change the extension in script)
 
 ### 2. Create .env file in `scripts/` folder
-And write your OpenAI api key inside
+And write your OpenAI API key inside
 `OPENAI_API_KEY=<your-api-key>`
 
 ### 3. Run scripts/ingest.py
