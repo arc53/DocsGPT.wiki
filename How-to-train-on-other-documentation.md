@@ -1,6 +1,8 @@
 ## How to train on other documentation
 This AI can use any documentation, but first it needs to be prepared for similarity search. 
 
+![video-example-of-how-to-do-it](https://d3dg1063dc54p9.cloudfront.net/videos/how-to-vectorise.gif)
+
 Start by going to 
 `/scripts/` folder
 
