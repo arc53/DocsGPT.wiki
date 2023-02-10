@@ -3,8 +3,6 @@ This AI can use any documentation, but first it needs to be prepared for similar
 
 ![video-example-of-how-to-do-it](https://d3dg1063dc54p9.cloudfront.net/videos/how-to-vectorise.gif)
 
-
-![video-example-of-how-to-do-it](https://docsgpt.s3.eu-west-1.amazonaws.com/videos/how-to-vectorise.gif)
 Start by going to 
 `/scripts/` folder
 
