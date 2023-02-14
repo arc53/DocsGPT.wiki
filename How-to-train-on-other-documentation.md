@@ -35,3 +35,17 @@ It will tell you how much it will cost
 ### 5. Run web app
 Once you run it will use new context that is relevant to your documentation
 Make sure you select default in the dropdown in the UI
+
+## Customisation 
+You can learn more about options while running ingest.py by running:
+
+`python ingest.py --help`
+
+| Options                      |                                                                                                                          |
+|------------------------------|--------------------------------------------------------------------------------------------------------------------------|
+| --directory TEXT             | Path to the directory for index creation [default: inputs]                                                               |
+| --files TEXT                 | File paths to use (Optional; overrides directory)  E.g. --files inputs/1.md --files inputs/2.md                          |
+| --recursive / --no-recursive | Whether to recursively search in subdirectories [default: recursive]                                                     |
+| --limit INTEGER              | Maximum number of files to read                                                                                          |
+| --formats TEXT               | List of required extensions (list with .) Currently supported: .rst, .md, .pdf, .docx, .csv, .epub  [default: .rst, .md] |
+| --exclude / --no-exclude     | Whether to exclude hidden files (dotfiles)  [default: exclude]                                                           |
