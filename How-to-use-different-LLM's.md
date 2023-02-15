@@ -9,8 +9,11 @@ By default we use OpenAI's models but if you want to change it or even run it lo
 ### Go to .env file or set environment variables:
 
 `LLM_NAME=<your Text generation>`
+
 `API_KEY=<api_key for Text generation>`
+
 `EMBEDDINGS_NAME=<llm for embeddings>`
+
 `EMBEDDINGS_KEY=<api_key for embeddings>`
 
 You dont need to provide keys if you are happy with users providing theirs, so make sure you set LLM_NAME and EMBEDDINGS_NAME
