@@ -11,7 +11,8 @@ fetch("http://127.0.0.1:5000/api/answer", {
       "headers": {
             "Content-Type": "application/json; charset=utf-8"
       },
-      "body": JSON.stringify({"question":"Hi","history":null,"api_key":"OPENAI_API_KEY","embeddings_key":"OPENAI_API_KEY"})
+      "body": JSON.stringify({"question":"Hi","history":null,"api_key":"OPENAI_API_KEY","embeddings_key":"OPENAI_API_KEY",
+      "active_docs": "javascript/.project/ES2015/openai_text-embedding-ada-002/"})
 })
 .then((res) => res.text())
 .then(console.log.bind(console))
