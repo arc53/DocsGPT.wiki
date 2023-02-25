@@ -41,13 +41,16 @@ You can learn more about options while running ingest.py by running:
 
 `python ingest.py --help`
 
-| Options                      |                                                                                                                          |
-|------------------------------|--------------------------------------------------------------------------------------------------------------------------|
-| --dir TEXT                   | List of paths to directory for index creation. E.g. --dir inputs --dir inputs2  [default: inputs]                                                              |
-| --file TEXT                  | File paths to use (Optional; overrides directory)  E.g. --files inputs/1.md --files inputs/2.md                          |
-| --recursive / --no-recursive | Whether to recursively search in subdirectories [default: recursive]                                                     |
-| --limit INTEGER              | Maximum number of files to read                                                                                          |
-| --formats TEXT               | List of required extensions (list with .) Currently supported: .rst, .md, .pdf, .docx, .csv, .epub, .html  [default: .rst, .md] |
-| --exclude / --no-exclude     | Whether to exclude hidden files (dotfiles)  [default: exclude]                                                           |
-| -y, --yes                    | Whether to skip price confirmation
-|
+|            Options           |                                                                                                                                |
+|:----------------------------:|:------------------------------------------------------------------------------------------------------------------------------:|
+|          **ingest **         | Runs 'ingest' function converting documentation to to Faiss plus Index format                                                  |
+| --dir TEXT                   | List of paths to directory for index creation. E.g. --dir inputs --dir inputs2 [default: inputs]                               |
+| --file TEXT                  | File paths to use (Optional; overrides directory) E.g. --files inputs/1.md --files inputs/2.md                                 |
+| --recursive / --no-recursive | Whether to recursively search in subdirectories [default: recursive]                                                           |
+| --limit INTEGER              | Maximum number of files to read                                                                                                |
+| --formats TEXT               | List of required extensions (list with .) Currently supported: .rst, .md, .pdf, .docx, .csv, .epub, .html [default: .rst, .md] |
+| --exclude / --no-exclude     | Whether to exclude hidden files (dotfiles) [default: exclude]                                                                  |
+| -y, --yes                    | Whether to skip price confirmation                                                                                             |
+|          **convert**         | Creates documentation in .md format from source code                                                                           |
+| --dir TEXT                   | Path to a directory with source code. E.g. --dir inputs [default: inputs]                                                      |
+| --formats TEXT               | Source code language from which to create documentation. Supports py, js and java.  E.g. --formats py [default: py]            |
