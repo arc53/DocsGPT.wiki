@@ -25,11 +25,11 @@ And write your OpenAI API key inside
 
 ### 3. Run scripts/ingest.py
 
-`python ingest.py`
+`python ingest.py ingest`
 
 It will tell you how much it will cost
 
-### 4. Move `docs.index` and `faiss_store.pkl` generated in `scripts/` to `application/` folder. 
+### 4. Move `docs.index` and `faiss_store.pkl` generated in `scripts/output` to `application/` folder. 
 
 
 ### 5. Run web app
