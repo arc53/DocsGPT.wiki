@@ -48,7 +48,7 @@ You can learn more about options while running ingest.py by running:
 | --file TEXT                  | File paths to use (Optional; overrides directory) E.g. --files inputs/1.md --files inputs/2.md                                 |
 | --recursive / --no-recursive | Whether to recursively search in subdirectories [default: recursive]                                                           |
 | --limit INTEGER              | Maximum number of files to read                                                                                                |
-| --formats TEXT               | List of required extensions (list with .) Currently supported: .rst, .md, .pdf, .docx, .csv, .epub, .html [default: .rst, .md] |
+| --formats TEXT               | List of required extensions (list with .) Currently supported: .rst, .md, .mdx, .pdf, .docx, .csv, .epub, .html [default: .rst, .md] |
 | --exclude / --no-exclude     | Whether to exclude hidden files (dotfiles) [default: exclude]                                                                  |
 | -y, --yes                    | Whether to skip price confirmation                                                                                             |
 |                              |                                                                                                                                |
