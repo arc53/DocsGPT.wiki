@@ -15,7 +15,7 @@ Copy .env_sample and create .env with your openai API token
 
 To install the Chrome extension:
 
-1. In the DocsGPT GitHub repository, click on the "Code" button and select "Download ZIP"
+1. In the DocsGPT GitHub repository, click on the "Code" button and select [Download ZIP](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
 2. Unzip the downloaded file to a location you can easily access
 3. Open the Google Chrome browser and click on the three dots menu (upper right corner)
 4. Select "More Tools" and then "Extensions"
