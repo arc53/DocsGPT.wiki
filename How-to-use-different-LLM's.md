@@ -18,8 +18,8 @@ By default we use OpenAI's models but if you want to change it or even run it lo
 
 You dont need to provide keys if you are happy with users providing theirs, so make sure you set LLM_NAME and EMBEDDINGS_NAME
 
-Options:
-LLM_NAME (openai, manifest, huggingface, cohere)
+Options:  
+LLM_NAME (openai, manifest, huggingface, cohere)  
 EMBEDDINGS_NAME (openai_text-embedding-ada-002, huggingface_sentence-transformers/all-mpnet-base-v2, huggingface_hkunlp/instructor-large, cohere_medium)
 
 Thats it!
