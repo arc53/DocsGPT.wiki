@@ -3,6 +3,7 @@ Welcome to the DocsGPT wiki!
 ## Guides:
 
 ### Launching Web App
+Make sure you have python 3.10 or 3.11 installed
 1. Navigate to `/application` folder
 2. Install dependencies
 `pip install -r requirements.txt`
