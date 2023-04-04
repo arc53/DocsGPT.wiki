@@ -6,7 +6,7 @@ This AI can use any documentation, but first it needs to be prepared for similar
 Start by going to 
 `/scripts/` folder
 
-If you open this file you will see that it uses RST files from the folder to create a `docs.index` and `faiss_store.pkl`. 
+If you open this file you will see that it uses RST files from the folder to create a `index.faiss` and `index.pkl`. 
 
 It currently uses OPEN_AI to create vector store, so make sure your documentation is not too big. Pandas cost me around 3-4$
 
@@ -29,7 +29,7 @@ And write your OpenAI API key inside
 
 It will tell you how much it will cost
 
-### 4. Move `docs.index` and `faiss_store.pkl` generated in `scripts/output` to `application/` folder. 
+### 4. Move `index.faiss` and `index.pkl` generated in `scripts/output` to `application/` folder. 
 
 
 ### 5. Run web app
