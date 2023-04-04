@@ -3,14 +3,14 @@ Welcome to the DocsGPT wiki!
 ## Guides:
 
 ### Launching Web App
-Make sure you have python 3.10 or 3.11 installed
-1. Navigate to `/application` folder
-2. Install dependencies
-`pip install -r requirements.txt`
-3. Prepare a .env file.
-Copy .env_sample and create .env with your openai API token
-4. Run the app
-`python app.py`
+Note: Make sure you have docker installed
+
+1. Open dowload this repository with git clone https://github.com/arc53/DocsGPT.git
+2. Open docker-compose.yaml and replace <your_api_key> with your OpenAI's key (there are 4 places)
+3. Run docker-compose build && docker-compose up
+4. Navigate to http://localhost:5173/
+
+To stop just run Ctrl + C
 
 ### Chrome Extension
 
