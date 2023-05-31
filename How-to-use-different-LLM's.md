@@ -16,6 +16,8 @@ By default we use OpenAI's models but if you want to change it or even run it lo
 
 `EMBEDDINGS_KEY=<api_key for embeddings>`
 
+`VITE_API_STREAMING=<true or false (true if using openai, false for all others)>`
+
 You dont need to provide keys if you are happy with users providing theirs, so make sure you set LLM_NAME and EMBEDDINGS_NAME
 
 Options:  
