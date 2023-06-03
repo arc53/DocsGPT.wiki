@@ -1,4 +1,4 @@
-###To start chatwoot extension:
+### To start chatwoot extension:
 1. Prepare and start the DocsGPT itself (load your documentation too) 
 Follow our [wiki](https://github.com/arc53/DocsGPT/wiki) to start it and to [ingest](https://github.com/arc53/DocsGPT/wiki/How-to-train-on-other-documentation) data
 2. Go to chatwoot, Navigate to your profile (bottom left), click on profile settings, scroll to the bottom and copy Access Token 
