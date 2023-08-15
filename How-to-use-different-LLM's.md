@@ -21,29 +21,12 @@ By default we use OpenAI's models but if you want to change it or even run it lo
 You dont need to provide keys if you are happy with users providing theirs, so make sure you set LLM_NAME and EMBEDDINGS_NAME
 
 Options:  
-LLM_NAME (openai, manifest, huggingface, cohere)  
+LLM_NAME (openai, manifest, cohere, Arc53/docsgpt-14b, Arc53/docsgpt-7b-falcon)  
 EMBEDDINGS_NAME (openai_text-embedding-ada-002, huggingface_sentence-transformers/all-mpnet-base-v2, huggingface_hkunlp/instructor-large, cohere_medium)
 
 Thats it!
 
-### Hosting everything locally
+### Hosting everything locally and privately (for using our optimised open-source models)
 If you are working with important data and dont want anything to leave your premises.
 
-Use [Manifest](https://github.com/HazyResearch/manifest) to host API locally:
-Just run in a seperate shell.
-You will need 80gb of extra space on your disk
-```
-python3 -m manifest.api.app \
-    --model_type huggingface \
-    --model_name_or_path bigscience/T0pp \
-    --use_hf_parallelize
-```
-
-But I would recommend bloom model as it works much better, but be warned you will need a server with 240GB of GPU memory
-```
-python3 -m manifest.api.app \
-    --model_type huggingface \
-    --model_name_or_path bigscience/bloom \
-    --use_bitsandbytes \
-    --percent_max_gpu_mem_reduction 0.85
-```
+Make sure you set SELF_HOSTED_MODEL as true in you .env variable and for your LLM_NAME you can use anything thats on Huggingface 
