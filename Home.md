@@ -1,3 +1,5 @@
+# We migrated our wiki to [New Wiki](https://docs.docsgpt.co.uk/)
+
 Welcome to the DocsGPT wiki!
 
 ## Guides:
